@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Звіт виробничої практики 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">Богач Надія</div>
+            <ul class="nav-links">
+                <li><a href="#about">Про практику</a></li>
+                <li><a href="#tasks">Завдання</a></li>
+                <li><a href="#participation">Участь у роботі</a></li>
+                <li><a href="#research">Дослідження</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="section hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h1>Звіт виробничої практики 2026</h1>
+            <p class="subtitle">[Fundamentals] .NET: C# Advanced & Data Processing</p>
+
+            <div class="hero-cards">
+                <div class="card stat-card">
+                    <h3>2 курси</h3>
+                </div>
+                <div class="card stat-card">
+                    <h3>113+ годин</h3>
+                    <p>навчання</p>
+                </div>
+                <div class="card stat-card">
+                    <h3>2585/2650</h3>
+                    <p>балів (Результат)</p>
+                </div>
+            </div>
+
+            <a href="#about" class="btn btn-primary smooth-scroll">Перейти до змісту &darr;</a>
+        </div>
+    </header>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">Про практику</h2>
+            <div class="about-content">
+                <div class="timeline-line"></div>
+                <div class="about-cards">
+                    <div class="card about-card">
+                        <div class="icon">📅</div>
+                        <div class="info">
+                            <h3>Термін</h3>
+                            <p>16 березня — 27 квітня 2026 р.</p>
+                        </div>
+                    </div>
+                    <div class="card about-card">
+                        <div class="icon">🏢</div>
+                        <div class="info">
+                            <h3>Виробнича база</h3>
+                            <p>EPAM Systems (EPAM Campus) — платформа онлайн-навчання learn.epam.com. Коротко: EPAM
+                                Systems — міжнародна компанія в галузі розробки програмного забезпечення та цифрових
+                                послуг, присутня у понад 50 країнах. EPAM Campus — навчальна платформа компанії для
+                                підготовки майбутніх розробників через структуровані інтернатурні програми.</p>
+                        </div>
+                    </div>
+                    <div class="card about-card">
+                        <div class="icon">💻</div>
+                        <div class="info">
+                            <h3>Робоче місце</h3>
+                            <p>Онлайн-формат, індивідуальна робота на навчальній платформі EPAM Campus. Виконання
+                                завдань через особистий кабінет студента.</p>
+                        </div>
+                    </div>
+                    <div class="card about-card">
+                        <div class="icon">👩‍🏫</div>
+                        <div class="info">
+                            <h3>Керівник від бази</h3>
+                            <p>Беца Людмила Василівна</p>
+                        </div>
+                    </div>
+                    <div class="card about-card">
+                        <div class="icon">🎓</div>
+                        <div class="info">
+                            <h3>Склад групи</h3>
+                            <p>Богач Надія, група КН-41, 4 курс бакалаврат, факультет математики та інформатики,
+                                спеціальність 122 «Комп'ютерні науки».</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="progress-container">
+                <p>Загальний результат: 97%</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-width="97%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tasks" class="section tasks">
+        <div class="container">
+            <h2 class="section-title">Індивідуальні завдання</h2>
+
+            <div class="module">
+                <div class="module-header">
+                    <h3>C# Advanced</h3>
+                    <span class="badge">48 год 15 хв · 1175/1220 балів</span>
+                </div>
+                <div class="topics-grid">
+
+                    <div class="card topic-block pink-border">
+                        <div class="topic-header"><span class="topic-icon">🔍</span>
+                            <h4>Reflection</h4>
+                        </div>
+                        <p>Тема присвячена механізму .NET, який дозволяє програмі під час виконання аналізувати та
+                            змінювати власну структуру. Ціль — навчитись отримувати метадані типів, методів,
+                            властивостей через <code>System.Type</code>, працювати з атрибутами та динамічно створювати
+                            екземпляри об'єктів. Застосовується у фреймворках (наприклад, ASP.NET Core використовує
+                            рефлексію для Dependency Injection), серіалізаторах, тестових фреймворках.</p>
+                        <div class="code-example">
+                            <p><strong>Приклад — отримання методів класу:</strong></p>
+                            <pre><code>using System.Reflection;
+
+Type type = typeof(string);
+MethodInfo[] methods = type.GetMethods(BindingFlags.Public | BindingFlags.Instance);
+
+Console.WriteLine($"Клас: {type.Name}");
+Console.WriteLine($"Кількість публічних методів: {methods.Length}");
+foreach (var m in methods.Take(5))
+    Console.WriteLine($"  → {m.Name}({string.Join(", ", m.GetParameters().Select(p => p.ParameterType.Name))})");
+</code></pre>
+                            <div class="result-box">
+                                <strong>Вивід:</strong><br>
+                                Клас: String<br>
+                                Кількість публічних методів: 93<br>
+                                &nbsp;&nbsp;→ Replace(String, String)<br>
+                                &nbsp;&nbsp;→ Split(Char[])<br>
+                                &nbsp;&nbsp;→ Contains(String)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block lavender-border">
+                        <div class="topic-header"><span class="topic-icon">📄</span>
+                            <h4>XML Serialization</h4>
+                        </div>
+                        <p>Ціль — опанувати перетворення об'єктів C# у XML-рядки і назад. Вивчалось два підходи:
+                            <code>XmlSerializer</code> для простих об'єктів та <code>XDocument</code> / LINQ to XML для
+                            ручної обробки XML-дерева. Застосовується у конфігураційних файлах, API старого формату,
+                            обміні даними між системами.
+                        </p>
+                        <div class="code-example">
+                            <p><strong>Приклад — серіалізація об'єкта в XML:</strong></p>
+                            <pre><code>public class Student { public string Name { get; set; } public int Age { get; set; } }
+
+var student = new Student { Name = "Олена", Age = 22 };
+var serializer = new XmlSerializer(typeof(Student));
+using var writer = new StringWriter();
+serializer.Serialize(writer, student);
+Console.WriteLine(writer.ToString());</code></pre>
+                            <div class="result-box">
+                                <strong>Вивід (XML):</strong><br>
+                                &lt;Student&gt;<br>
+                                &nbsp;&nbsp;&lt;Name&gt;Олена&lt;/Name&gt;<br>
+                                &nbsp;&nbsp;&lt;Age&gt;22&lt;/Age&gt;<br>
+                                &lt;/Student&gt;
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block blue-border">
+                        <div class="topic-header"><span class="topic-icon">📦</span>
+                            <h4>JSON Serialization</h4>
+                        </div>
+                        <p>Ціль — опанувати роботу з JSON — основним форматом обміну даними у сучасних web-API.
+                            Вивчались <code>System.Text.Json</code> (вбудований у .NET 5+) та
+                            <code>Newtonsoft.Json</code>. Налаштування іменування властивостей, ігнорування
+                            null-значень, серіалізація вкладених об'єктів та колекцій.
+                        </p>
+                        <div class="code-example">
+                            <p><strong>Приклад — серіалізація / десеріалізація JSON:</strong></p>
+                            <pre><code>var options = new JsonSerializerOptions { 
+    WriteIndented = true,
+    PropertyNamingPolicy = JsonNamingPolicy.CamelCase 
+};
+
+var product = new { Name = "Laptop", Price = 29999.99, InStock = true };
+string json = JsonSerializer.Serialize(product, options);
+Console.WriteLine(json);</code></pre>
+                            <div class="result-box">
+                                <strong>Вивід (JSON):</strong><br>
+                                {<br>
+                                &nbsp;&nbsp;"name": "Laptop",<br>
+                                &nbsp;&nbsp;"price": 29999.99,<br>
+                                &nbsp;&nbsp;"inStock": true<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block pink-border">
+                        <div class="topic-header"><span class="topic-icon">🧵</span>
+                            <h4>Threads and Thread Pool</h4>
+                        </div>
+                        <p>Ціль — зрозуміти основи багатопотокового програмування: як створювати потоки
+                            (<code>Thread</code>), керувати їхнім пріоритетом та завершенням. <code>ThreadPool</code> —
+                            пул повторно використовуваних потоків, який оптимізує ресурси. Застосовується у фонових
+                            завданнях, паралельній обробці файлів.</p>
+                        <div class="code-example">
+                            <p><strong>Приклад — створення потоку та ThreadPool:</strong></p>
+                            <pre><code>// Створення окремого потоку
+var thread = new Thread(() => {
+    Console.WriteLine($"Thread ID: {Thread.CurrentThread.ManagedThreadId}");
+    Thread.Sleep(1000);
+    Console.WriteLine("Потік завершено!");
+});
+thread.Start();
+
+// Використання ThreadPool
+ThreadPool.QueueUserWorkItem(_ => {
+    Console.WriteLine($"ThreadPool ID: {Thread.CurrentThread.ManagedThreadId}");
+});</code></pre>
+                            <div class="result-box">
+                                <strong>Вивід:</strong><br>
+                                Thread ID: 4<br>
+                                ThreadPool ID: 5<br>
+                                Потік завершено!
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block lavender-border">
+                        <div class="topic-header"><span class="topic-icon">🔒</span>
+                            <h4>Synchronization</h4>
+                        </div>
+                        <p>Ціль — навчитись запобігати стану гонки (race condition) при спільному доступі кількох
+                            потоків до одних даних. Вивчались конструкції <code>lock</code>, <code>Monitor</code>,
+                            <code>Mutex</code>, <code>Semaphore</code>, <code>AutoResetEvent</code>,
+                            <code>ManualResetEvent</code>. Кожен інструмент вирішує свій сценарій: lock — для простого
+                            захисту блоку, Semaphore — для обмеження кількості одночасних потоків.
+                        </p>
+                        <div class="code-example">
+                            <p><strong>Приклад — lock для безпечного лічильника:</strong></p>
+                            <pre><code>private static int _counter = 0;
+private static readonly object _lock = new();
+
+void IncrementSafely() {
+    for (int i = 0; i &lt; 1000; i++) {
+        lock (_lock) { _counter++; }
+    }
+}
+
+// Запуск 10 потоків одночасно
+var tasks = Enumerable.Range(0, 10)
+    .Select(_ => Task.Run(IncrementSafely)).ToArray();
+Task.WaitAll(tasks);
+Console.WriteLine($"Результат: {_counter}"); // Завжди 10000</code></pre>
+                            <div class="result-box">
+                                <strong>Вивід:</strong> Результат: 10000 (без lock було б ~7500–9800 через race
+                                condition)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block blue-border">
+                        <div class="topic-header"><span class="topic-icon">⚡</span>
+                            <h4>Task Parallel Library (TPL)</h4>
+                        </div>
+                        <p>Ціль — паралельне виконання незалежних завдань через <code>Task</code>,
+                            <code>Parallel.For</code>, <code>Parallel.ForEach</code> та PLINQ. TPL автоматично
+                            розподіляє роботу між ядрами процесора. Застосовується для масової обробки даних,
+                            паралельних HTTP-запитів.
+                        </p>
+                        <div class="code-example">
+                            <p><strong>Приклад — Parallel.ForEach для обробки масиву:</strong></p>
+                            <pre><code>var numbers = Enumerable.Range(1, 10).ToList();
+var results = new ConcurrentBag&lt;string&gt;();
+
+Parallel.ForEach(numbers, num => {
+    var square = num * num;
+    results.Add($"{num}² = {square} (Thread {Thread.CurrentThread.ManagedThreadId})");
+});
+
+foreach (var r in results.OrderBy(r => r))
+    Console.WriteLine(r);</code></pre>
+                            <div class="result-box">
+                                <strong>Вивід:</strong><br>
+                                1² = 1 (Thread 4) | 2² = 4 (Thread 7) | 3² = 9 (Thread 4) | ...<br>
+                                <em>Потоки розподіляються автоматично між ядрами CPU.</em>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block pink-border">
+                        <div class="topic-header"><span class="topic-icon">🔄</span>
+                            <h4>Asynchronous Programming</h4>
+                        </div>
+                        <p>Ціль — опанувати <code>async/await</code> — сучасний спосіб написання неблокуючого коду.
+                            Різниця між <code>Task</code> та <code>ValueTask</code>. Обробка виключень у ланцюгах await.
+                            Застосовується у web-запитах, роботі з файловою системою, будь-яких I/O операціях.</p>
+                        <div class="code-example">
+                            <p><strong>Приклад — асинхронне завантаження даних:</strong></p>
+                            <pre><code>async Task&lt;string&gt; FetchDataAsync(string url) {
+    using var client = new HttpClient();
+    Console.WriteLine("Завантаження...");
+    string data = await client.GetStringAsync(url);
+    Console.WriteLine($"Отримано {data.Length} символів");
+    return data;
+}
+
+// Виклик — потік НЕ блокується під час очікування
+var result = await FetchDataAsync("https://api.example.com/data");</code></pre>
+                            <div class="result-box">
+                                <strong>Вивід:</strong><br>
+                                Завантаження...<br>
+                                Отримано 4523 символів<br>
+                                <em>Головний потік залишається вільним для інших задач.</em>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="module-details">
+                    <p><strong>Мови програмування та засоби:</strong> C# 12, .NET 8, Visual Studio 2022, платформа EPAM
+                        Campus (LMS), Git для версійного контролю, xUnit або NUnit для тестів.</p>
+                    <p><strong>Алгоритм виконання завдань модуля:</strong> Теорія → Тести → Практичне кодове завдання з
+                        автоперевіркою → Фінальний тест модуля.</p>
+                    <p><strong>Апробація:</strong> Всі практичні завдання проходили автоматизовану перевірку на
+                        платформі EPAM Campus. Загальний результат по модулю — 1175 з 1220 балів (96,3%).</p>
+                </div>
+            </div>
+
+            <div class="module mt-4">
+                <div class="module-header">
+                    <h3>Data Processing</h3>
+                    <span class="badge">65 год 11 хв · 1410/1430 балів</span>
+                </div>
+                <div class="topics-grid">
+
+                    <div class="card topic-block lavender-border">
+                        <div class="topic-header"><span class="topic-icon">🗄️</span>
+                            <h4>Relational Databases Basics</h4>
+                        </div>
+                        <p>Ціль — зрозуміти теоретичну основу реляційних баз даних: таблиці, зв'язки (1:1, 1:N, N:M),
+                            первинні та зовнішні ключі, нормальні форми. Застосовується як фундамент для будь-якої
+                            подальшої роботи з SQL.</p>
+                        <div class="code-example">
+                            <p><strong>Приклад — створення зв'язаних таблиць:</strong></p>
+                            <pre><code>CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    FullName NVARCHAR(100) NOT NULL,
+    GroupName NVARCHAR(20)
+);
+
+CREATE TABLE Grades (
+    GradeID INT PRIMARY KEY,
+    StudentID INT FOREIGN KEY REFERENCES Students(StudentID),
+    Subject NVARCHAR(50),
+    Score INT CHECK (Score BETWEEN 0 AND 100)
+);</code></pre>
+                            <div class="result-box"><strong>Результат:</strong> Створено дві таблиці зі зв'язком 1:N —
+                                один студент має багато оцінок.</div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block blue-border">
+                        <div class="topic-header"><span class="topic-icon">🔎</span>
+                            <h4>SQL Querying</h4>
+                        </div>
+                        <p>Ціль — навчитись отримувати дані з реляційної БД: SELECT з WHERE, об'єднання через JOIN
+                            (INNER, LEFT, RIGHT, FULL), GROUP BY з агрегатними функціями, підзапити.</p>
+                        <div class="code-example">
+                            <p><strong>Приклад — JOIN + GROUP BY:</strong></p>
+                            <pre><code>SELECT s.FullName, COUNT(g.GradeID) AS TotalGrades,
+       AVG(g.Score) AS AvgScore
+FROM Students s
+LEFT JOIN Grades g ON s.StudentID = g.StudentID
+GROUP BY s.FullName
+HAVING AVG(g.Score) > 80
+ORDER BY AvgScore DESC;</code></pre>
+                            <div class="result-box"><strong>Результат:</strong><br>Олена К. | 5 оцінок | Середній:
+                                92<br>Іван П. | 5 оцінок | Середній: 85</div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block pink-border">
+                        <div class="topic-header"><span class="topic-icon">🏗️</span>
+                            <h4>Practice: SQL DDL — 200/200</h4>
+                        </div>
+                        <p>Ціль — описувати структуру БД: <code>CREATE TABLE</code>, <code>ALTER TABLE</code>,
+                            <code>DROP TABLE</code>, обмеження та індекси.
+                        </p>
+                        <div class="code-example">
+                            <p><strong>Приклад — ALTER TABLE та індекси:</strong></p>
+                            <pre><code>ALTER TABLE Students ADD Email NVARCHAR(100) UNIQUE;
+CREATE INDEX IX_Students_Group ON Students(GroupName);
+ALTER TABLE Students ADD CONSTRAINT CK_Age CHECK (Age >= 16);</code></pre>
+                            <div class="result-box"><strong>Результат:</strong> Структура оновлена. Оцінка:
+                                <strong>200/200</strong>.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block lavender-border">
+                        <div class="topic-header"><span class="topic-icon">📝</span>
+                            <h4>Practice: SQL DML — 500/500</h4>
+                        </div>
+                        <p>Маніпуляція даними: INSERT, UPDATE, DELETE, складні SELECT з JOIN та підзапитами.
+                            Максимальний бал.</p>
+                        <div class="code-example">
+                            <p><strong>Приклад — INSERT + UPDATE з підзапитом:</strong></p>
+                            <pre><code>INSERT INTO Students (StudentID, FullName, GroupName)
+VALUES (1, 'Олена Коваленко', 'КНМ-11');
+
+UPDATE Students SET GroupName = 'КНМ-12'
+WHERE StudentID IN (
+    SELECT StudentID FROM Grades WHERE Score > 95
+);</code></pre>
+                            <div class="result-box"><strong>Результат:</strong> Оцінка: <strong>500/500</strong>.</div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block blue-border">
+                        <div class="topic-header"><span class="topic-icon">🚀</span>
+                            <h4>Practice: SQL DML Advanced — 200/200</h4>
+                        </div>
+                        <p>Поглиблений рівень: віконні функції (<code>ROW_NUMBER</code>, <code>RANK</code>), CTE,
+                            транзакції, процедури та тригери.</p>
+                        <div class="code-example">
+                            <p><strong>Приклад — CTE + віконні функції:</strong></p>
+                            <pre><code>WITH RankedStudents AS (
+    SELECT FullName,
+           AVG(g.Score) AS AvgScore,
+           ROW_NUMBER() OVER (ORDER BY AVG(g.Score) DESC) AS Rank
+    FROM Students s JOIN Grades g ON s.StudentID = g.StudentID
+    GROUP BY s.FullName
+)
+SELECT * FROM RankedStudents WHERE Rank <= 3;</code></pre>
+                            <div class="result-box"><strong>Результат:</strong><br>1. Олена К. — 95<br>2. Марія С. —
+                                91<br>3. Іван П. — 88</div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block pink-border">
+                        <div class="topic-header"><span class="topic-icon">🤖</span>
+                            <h4>Practice: SQL & AI</h4>
+                        </div>
+                        <p>Застосування SQL у контексті аналізу даних для AI-систем, робота з великими наборами даних,
+                            підготовка вибірок для навчання моделей.</p>
+                    </div>
+
+                    <div class="card topic-block lavender-border">
+                        <div class="topic-header"><span class="topic-icon">🔌</span>
+                            <h4>ADO.NET — 130/130</h4>
+                        </div>
+                        <p>Підключення до БД з C# без ORM: <code>SqlConnection</code>, <code>SqlCommand</code>,
+                            <code>SqlDataReader</code>, <code>DataSet</code>. Практичне завдання «Northwind Employee
+                            Service».
+                        </p>
+                        <div class="code-example">
+                            <p><strong>Приклад — зчитування даних:</strong></p>
+                            <pre><code>using var conn = new SqlConnection(connStr);
+await conn.OpenAsync();
+var cmd = new SqlCommand("SELECT FirstName, LastName FROM Employees", conn);
+using var reader = await cmd.ExecuteReaderAsync();
+while (await reader.ReadAsync())
+    Console.WriteLine($"{reader["FirstName"]} {reader["LastName"]}");</code></pre>
+                            <div class="result-box"><strong>Вивід:</strong><br>Nancy Davolio<br>Andrew Fuller<br>Janet
+                                Leverling</div>
+                        </div>
+                    </div>
+
+                    <div class="card topic-block blue-border">
+                        <div class="topic-header"><span class="topic-icon">🧩</span>
+                            <h4>Entity Framework Core — 117/130</h4>
+                        </div>
+                        <p>ORM EF Core: <code>DbContext</code>, <code>DbSet</code>, міграції, Code First / Database
+                            First. LINQ замість SQL. Завдання «Northwind Employee Service [EF Core]».</p>
+                        <div class="code-example">
+                            <p><strong>Приклад — LINQ через EF Core:</strong></p>
+                            <pre><code>using var ctx = new NorthwindContext();
+var top = await ctx.Employees
+    .Where(e => e.Orders.Count > 50)
+    .OrderByDescending(e => e.Orders.Count)
+    .Select(e => new { e.FirstName, e.LastName, Cnt = e.Orders.Count })
+    .ToListAsync();
+
+top.ForEach(e => Console.WriteLine($"{e.FirstName} {e.LastName}: {e.Cnt}"));</code></pre>
+                            <div class="result-box"><strong>Вивід:</strong><br>Margaret Peacock: 156<br>Janet Leverling:
+                                127<br>Nancy Davolio: 123</div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="module-details">
+                    <p><strong>Мови програмування та засоби:</strong> C# 12, .NET 8, SQL Server / T-SQL, Entity
+                        Framework Core 8, ADO.NET, SSMS, EPAM Campus.</p>
+                    <p><strong>Алгоритм виконання:</strong> Теорія → Тест → Практика (SQL-запити з автоперевіркою) →
+                        Підсумковий тест.</p>
+                    <p><strong>Апробація:</strong> SQL-практики перевірялись автоматично шляхом звірки результуючих
+                        таблиць. Загальний результат — 1410 з 1430 балів (98,6%).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="participation" class="section participation alt-bg">
+        <div class="container">
+            <h2 class="section-title">Участь у виробничій та науковій роботі підрозділу</h2>
+            <div class="participation-content">
+                <div class="text-content">
+                    <p>Практика проходила у форматі повного онлайн-навчання на платформі EPAM Campus. Зворотний зв'язок
+                        від куратора Беци Л. В. забезпечував контроль проміжних результатів та коригування навчального
+                        плану. Регулярна взаємодія відбувалась через механізми платформи: звіти про прогрес, результати
+                        завдань та тестів.</p>
+                    <p>Під час проходження практики отримано практичний досвід роботи з корпоративним форматом навчання
+                        EPAM — структурованими шляхами (Learning Paths), дедлайнами модулів та системою автоматичного
+                        оцінювання. Це відповідає реальним умовам роботи у великій IT-компанії, де постійне самонавчання
+                        є частиною робочого процесу.</p>
+                </div>
+                <div class="info-graphics">
+                    <div class="graphic-item">
+                        <span class="icon">💻</span>
+                        <span>Онлайн-платформа EPAM Campus</span>
+                    </div>
+                    <div class="graphic-item">
+                        <span class="icon">📊</span>
+                        <span>Автоматичне оцінювання коду</span>
+                    </div>
+                    <div class="graphic-item">
+                        <span class="icon">📈</span>
+                        <span>Структуровані Learning Paths</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="research" class="section research dark-bg">
+        <div class="container">
+            <h2 class="section-title">Результати наукових досліджень</h2>
+            <div class="research-content card dark-card">
+                <p>Паралельно з виконанням навчальних завдань практики, опановані технології безпосередньо пов'язані з
+                    темою кваліфікаційної роботи. Зокрема, знання Entity Framework Core та ADO.NET формують технологічну
+                    основу для реалізації рівня доступу до даних у дипломному проєкті. Асинхронне програмування
+                    (async/await, TPL) застосовуватиметься для забезпечення продуктивності серверної частини. Рефлексія
+                    та JSON-серіалізація є інструментами побудови гнучкої архітектури додатку.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Богач Надія. Виробнича практика, ПНУ ім. В. Стефаника</p>
+            </div>
+            <div class="footer-center">
+                <a href="#">EPAM Campus</a> | <a href="#">ПНУ ім. В. Стефаника</a>
+            </div>
+            <div class="footer-right">
+                <a href="#hero" class="btn btn-up smooth-scroll">Повернутись нагору &uarr;</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
